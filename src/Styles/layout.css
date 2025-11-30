@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  background: #eef2f5;
+  font-family: system-ui, sans-serif;
+}
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}

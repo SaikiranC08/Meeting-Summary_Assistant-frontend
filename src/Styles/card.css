@@ -1,0 +1,27 @@
+.section-card {
+  background: white;
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid rgba(15,23,36,0.04);
+  box-shadow: 0 6px 18px rgba(11,22,39,0.04);
+  margin-bottom: 12px;
+}
+
+.section-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* colored variants */
+.risk-high { background: var(--risk-high); }
+.risk-medium { background: var(--risk-medium); }
+.risk-low { background: var(--risk-low); }
+
+.section-card--neutral {
+  background: #fffaf8;
+}
+
+/* small text */
+.section-body { font-size: 14px; color: var(--text); }
+.empty-text { color: #6b7280; font-style: italic; }
